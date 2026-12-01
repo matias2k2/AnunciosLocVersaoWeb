@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-AnuncioslocServerApplication<anunciosloc-server>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "tinario9954.gmail.com.anunciosloc_server.AnuncioslocServerApplication",
+            "projectName": "anunciosloc-server",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
