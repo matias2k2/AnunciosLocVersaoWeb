@@ -17,10 +17,9 @@ import jakarta.persistence.OneToOne;
 import jakarta.persistence.Table;
 import jakarta.persistence.UniqueConstraint;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-@Getter @Setter @NoArgsConstructor
+@Getter @Setter 
 @Entity
 @Table(name = "user_positions",
        uniqueConstraints = @UniqueConstraint(name = "uk_position_user", columnNames = "user_id"))

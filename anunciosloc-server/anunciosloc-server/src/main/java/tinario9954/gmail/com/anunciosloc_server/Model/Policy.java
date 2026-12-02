@@ -15,12 +15,12 @@ import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
+
 import lombok.Setter;
 import tinario9954.gmail.com.anunciosloc_server.Enums.PolicyType;
 
 
-@Getter @Setter @NoArgsConstructor
+@Getter @Setter 
 @Entity
 @Table(name = "policies")
 public class Policy {

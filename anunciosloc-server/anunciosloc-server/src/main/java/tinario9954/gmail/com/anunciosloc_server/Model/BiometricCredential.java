@@ -18,15 +18,18 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 import tinario9954.gmail.com.anunciosloc_server.Enums.BiometricType;
+import tinario9954.gmail.com.anunciosloc_server.Enums.SignatureAlgorithm;
 
-@Getter 
-@Setter 
+@Getter
+@Setter
 @NoArgsConstructor
 @Entity
 @Table(name = "biometric_credentials",
        uniqueConstraints = @UniqueConstraint(name = "uk_bio_user_device", columnNames = {"user_id", "device_id"}))
 public class BiometricCredential {
-    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
@@ -43,8 +46,9 @@ public class BiometricCredential {
     @Column(nullable = false, columnDefinition = "TEXT")
     private String publicKey;             // Base64 X.509
 
-    @Column(nullable = false)
-    private String algorithm = "SHA256withECDSA";
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false, length = 30)
+    private SignatureAlgorithm algorithm = SignatureAlgorithm.SHA256_WITH_ECDSA;
 
     @Column(nullable = false)
     private LocalDateTime createdAt = LocalDateTime.now();

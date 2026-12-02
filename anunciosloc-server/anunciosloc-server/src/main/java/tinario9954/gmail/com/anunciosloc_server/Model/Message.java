@@ -17,11 +17,10 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToOne;
 import jakarta.persistence.Table;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
 import lombok.Setter;
 import tinario9954.gmail.com.anunciosloc_server.Enums.DeliveryMode;
 
-@Getter @Setter @NoArgsConstructor
+@Getter @Setter 
 @Entity
 @Table(name = "messages", indexes = @Index(name = "idx_msg_location", columnList = "location_id"))
 public class Message {

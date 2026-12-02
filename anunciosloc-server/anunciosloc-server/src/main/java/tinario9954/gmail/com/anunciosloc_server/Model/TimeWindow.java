@@ -4,10 +4,9 @@ import java.time.LocalDateTime;
 
 import jakarta.persistence.Embeddable;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-@Getter @Setter @NoArgsConstructor
+@Getter @Setter 
 @Embeddable
 public class TimeWindow {
     private LocalDateTime startTime;

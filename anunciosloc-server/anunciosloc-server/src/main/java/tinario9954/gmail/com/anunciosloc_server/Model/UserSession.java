@@ -11,12 +11,12 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
+
 import lombok.Setter;
 
 @Getter 
 @Setter 
-@NoArgsConstructor
+
 @Entity
 @Table(name = "user_sessions", indexes = @Index(name = "idx_session_user", columnList = "user_id"))
 public class UserSession {

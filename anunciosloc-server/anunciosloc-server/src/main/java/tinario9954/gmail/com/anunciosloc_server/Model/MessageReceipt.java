@@ -13,10 +13,9 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 import jakarta.persistence.UniqueConstraint;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-@Getter @Setter @NoArgsConstructor
+@Getter @Setter 
 @Entity
 @Table(name = "message_receipts",
        uniqueConstraints = @UniqueConstraint(name = "uk_receipt_user_msg", columnNames = {"user_id", "message_id"}))

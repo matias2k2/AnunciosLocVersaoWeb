@@ -22,7 +22,6 @@ import tinario9954.gmail.com.anunciosloc_server.Enums.VerificationStatus;
 
 @Getter 
 @Setter 
-@NoArgsConstructor
 @Entity
 @Table(name = "identity_documents",
        uniqueConstraints = {
